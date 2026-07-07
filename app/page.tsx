@@ -59,7 +59,7 @@ export default function Home() {
             <p className="text-xs text-slate-500 leading-tight">English Pronunciation Assessment</p>
           </div>
           <a
-            href="https://github.com"
+            href="https://github.com/Nityom/Voice-Guide-Assignment"
             target="_blank"
             rel="noopener noreferrer"
             className="text-slate-400 hover:text-slate-700 transition-colors"
