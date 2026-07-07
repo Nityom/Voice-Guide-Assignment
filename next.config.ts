@@ -1,7 +1,8 @@
-import type { NextConfig } from "next";
+import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // music-metadata is ESM-only; tell Next.js to bundle it on the server side
+  serverExternalPackages: ['music-metadata'],
 };
 
 export default nextConfig;
